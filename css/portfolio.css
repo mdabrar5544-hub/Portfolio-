@@ -1,0 +1,471 @@
+/*
+    Md Nurul Abrar | A4 Portfolio CSS | 2026
+    External stylesheet used by every page in the portfolio website.
+*/
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* page background and main font */
+body {
+    background-color: #f4fbfb;
+    color: #17202a;
+    font-family: Arial, Helvetica, Verdana, sans-serif;
+    line-height: 1.6;
+}
+
+/* links */
+a {
+    color: #b32634;
+    font-weight: 700;
+}
+
+
+a:focus {
+    color: #1d3557;
+}
+
+/* header area */
+header {
+    align-items: center;
+    background-color: #e63946;
+    color: #ffffff;
+    display: flex;
+    gap: 18px;
+    justify-content: center;
+    padding: 18px 20px;
+    text-align: left;
+}
+
+/* logo image */
+.site-logo {
+    border: 3px solid #ffffff;
+    border-radius: 50%;
+    height: 68px;
+    width: 68px;
+}
+
+/* headings and text */
+h1 {
+    font-size: 38px;
+    font-weight: 800;
+}
+
+h2 {
+    color: #1d3557;
+    font-size: 28px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+h3 {
+    color: #263d5a;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    margin-top: 22px;
+}
+
+p {
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+ul {
+    list-style-type: square;
+    margin-bottom: 16px;
+    margin-left: 28px;
+}
+
+ol {
+    list-style-type: upper-roman;
+    margin-bottom: 16px;
+    margin-left: 28px;
+}
+
+li {
+    margin-bottom: 6px;
+}
+
+main {
+    margin: auto;
+    max-width: 1180px;
+    width: 92%;
+}
+
+section {
+    padding: 28px 24px;
+}
+
+/* navigation bar */
+nav {
+    background-color: #1d3557;
+    padding: 12px;
+    text-align: center;
+}
+
+/* navigation buttons */
+nav a {
+    background-color: #ffffff;
+    border: 2px solid #ffffff;
+    border-radius: 6px;
+    color: #1d3557;
+    display: inline-block;
+    font-size: 15px;
+    font-weight: 800;
+    margin: 4px;
+    min-width: 104px;
+    padding: 9px 12px;
+    text-align: center;
+    text-decoration: none;
+}
+
+nav a:hover,
+nav a:focus {
+    background-color: #f1faee;
+    border-color: #f1faee;
+    color: #b32634;
+}
+
+/* banner image */
+.hero {
+    max-width: none;
+    padding: 0;
+}
+
+.hero img {
+    display: block;
+    width: 100%;
+}
+
+/* white content panels */
+.intro-section,
+.resource-section,
+.content-panel,
+.skills-copy,
+.resume-wrapper section,
+.form-wrapper .content-panel,
+.form-launch .content-panel {
+    background-color: #ffffff;
+}
+
+/* two column layouts */
+.two-column,
+.evidence-grid {
+    display: grid;
+    gap: 24px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.two-column div,
+.profile-panel,
+.skills-image,
+.evidence-grid div {
+    background-color: #e8f0f4;
+    padding: 22px;
+}
+
+/* page grid layouts */
+.page-layout,
+.skills-layout {
+    display: grid;
+    gap: 24px;
+    grid-template-columns: 1fr 2fr;
+    padding: 28px 24px;
+}
+
+.skill-detail,
+.form-wrapper,
+.form-launch {
+    padding: 28px 0;
+}
+
+/* content spacing */
+.profile-panel,
+.content-panel,
+.skills-copy,
+.skills-image {
+    padding: 24px;
+}
+
+/* about page image */
+.about-img {
+    border-radius: 8px;
+    display: block;
+    margin: 16px 0;
+    max-width: 230px;
+    width: 100%;
+}
+
+.resume-wrapper {
+    padding: 24px;
+}
+
+/* resume page image */
+.human-img {
+    display: block;
+    margin: 8px auto 22px;
+    width: 130px;
+}
+
+/* skills page image */
+.skills-image img {
+    display: block;
+    width: 100%;
+}
+
+.highlight {
+    color: #b32634;
+    font-weight: 800;
+}
+
+.align-left {
+    text-align: left;
+}
+
+.align-center {
+    text-align: center;
+}
+
+.align-right {
+    text-align: right;
+}
+
+/* button links and form buttons */
+.button-link,
+.action-button,
+input[type="submit"],
+input[type="reset"] {
+    background-color: #1d3557;
+    border: 0;
+    border-radius: 6px;
+    color: #ffffff;
+    cursor: pointer;
+    display: inline-block;
+    font-size: 17px;
+    font-weight: 800;
+    padding: 12px 18px;
+    text-decoration: none;
+}
+
+.button-link:hover,
+.button-link:focus,
+.action-button:hover,
+.action-button:focus,
+input[type="submit"]:hover,
+input[type="reset"]:hover,
+input[type="submit"]:focus,
+input[type="reset"]:focus {
+    background-color: #b32634;
+    color: #ffffff;
+}
+
+/* resume table */
+table {
+    border-collapse: collapse;
+    margin-top: 16px;
+    width: 100%;
+}
+
+caption {
+    color: #1d3557;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+th,
+td {
+    border: 1px solid #566573;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #1d3557;
+    color: #ffffff;
+}
+
+/* A3 feedback fix: row striping improves table readability. */
+tbody tr:nth-child(even) {
+    background-color: #edf4f7;
+}
+
+/* form layout */
+form {
+    margin-top: 20px;
+}
+
+fieldset {
+    border: 2px solid #c8d8df;
+    margin-bottom: 20px;
+    padding: 18px;
+}
+
+legend {
+    color: #1d3557;
+    font-size: 20px;
+    font-weight: 800;
+    padding: 0 8px;
+}
+
+label {
+    display: block;
+    font-size: 17px;
+    font-weight: 700;
+    margin: 12px 0 6px;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    border: 1px solid #8aa0ad;
+    border-radius: 4px;
+    display: block;
+    font: inherit;
+    max-width: 100%;
+    padding: 10px;
+    width: 100%;
+}
+
+textarea {
+    min-height: 92px;
+}
+
+.option-group {
+    display: grid;
+    gap: 8px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.option-group label {
+    background-color: #f4fbfb;
+    border: 1px solid #c8d8df;
+    border-radius: 4px;
+    margin: 0;
+    padding: 10px;
+}
+
+.required {
+    color: #b32634;
+}
+
+.form-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.backup-link {
+    margin-top: 18px;
+}
+
+/* footer */
+footer {
+    background-color: #1d3557;
+    color: #ffffff;
+    margin-top: 28px;
+    padding: 18px 24px;
+    text-align: center;
+}
+
+footer a {
+    color: #ffffff;
+}
+
+/* small screen layout */
+@media (max-width: 760px) {
+    header,
+    .form-actions {
+        align-items: center;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    nav a {
+        width: calc(50% - 12px);
+    }
+
+    .two-column,
+    .page-layout,
+    .skills-layout,
+    .evidence-grid,
+    .option-group {
+        grid-template-columns: 1fr;
+    }
+}
+
+/*
+    Print-friendly rules remove navigation, backgrounds, and images.
+    The larger font size supports easier reading on printed pages.
+*/
+@media print {
+    body {
+        background: none;
+        color: #000000;
+        font-size: 14pt;
+    }
+
+    header,
+    footer,
+    section,
+    .intro-section,
+    .resource-section,
+    .content-panel,
+    .skills-copy,
+    .resume-wrapper section,
+    .two-column div,
+    .profile-panel,
+    .skills-image,
+    .evidence-grid div {
+        background: none;
+        border: 0;
+        color: #000000;
+    }
+
+    nav,
+    .site-logo,
+    .hero img,
+    .human-img,
+    .about-img,
+    .skills-image,
+    .action-button,
+    .backup-link {
+        display: none;
+    }
+
+    main,
+    .page-layout,
+    .skills-layout,
+    .two-column,
+    .evidence-grid {
+        display: block;
+        max-width: none;
+        padding: 0;
+        width: 100%;
+    }
+
+    h1,
+    h2,
+    h3,
+    p,
+    li,
+    td,
+    th,
+    label,
+    legend {
+        color: #000000;
+        font-size: 14pt;
+    }
+
+    a {
+        color: #000000;
+        text-decoration: underline;
+    }
+}
